@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://lorenzoamantea.dev"><img src="https://img.shields.io/badge/Portfolio-lorenzoamantea.dev-674fc9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="mailto:lorenzo.amantea1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -18,7 +17,6 @@
 - 🔭 I'm currently working on **TaskFlow** — a full-stack project management platform with an MCP server for AI agents
 - 🌱 Exploring **MCP (Model Context Protocol)**, AI agent tooling, and applied security
 - 💬 Ask me about **Python, TypeScript, FastAPI, Next.js, WebSockets, Docker**
-- 🌍 Find me at [lorenzoamantea.dev](https://lorenzoamantea.dev)
 
 ### 🛠️ Tech stack
 
@@ -33,7 +31,6 @@
 | ⭐ [**TaskFlow**](https://github.com/lorenzoamantea1/TaskFlow) | Full-stack project management: float-position Kanban board, teams & RBAC, mentions, notifications, analytics | TypeScript · Python · FastAPI · Next.js · Postgres |
 | 🤖 [**taskflow-mcp**](https://github.com/lorenzoamantea1/taskflow-mcp) | MCP server exposing the TaskFlow API as 22 stdio tools for AI agents (Claude Desktop, Claude Code, any MCP client) | Python |
 | 🔐 [**ShieldChat**](https://github.com/lorenzoamantea1/ShieldChat) | Secure chat over WebSockets with AES-GCM 256-bit message encryption and RSA authentication | Python |
-| 🌐 [**lorenzoamantea.dev**](https://github.com/lorenzoamantea1/lorenzoamantea.dev) | My personal website | React · Vite |
 
 ---
 
