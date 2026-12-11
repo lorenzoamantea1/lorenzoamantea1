@@ -12,27 +12,35 @@
 
 ---
 
-### 👨‍💻 About me
+## About
 
-- 🔭 I'm currently working on **TaskFlow** — a full-stack project management platform with an MCP server for AI agents
-- 🌱 Exploring **MCP (Model Context Protocol)**, AI agent tooling, and applied security
-- 💬 Ask me about **Python, TypeScript, FastAPI, Next.js, WebSockets, Docker**
+I'm a full-stack developer focused on building practical, production-grade software — from web applications to developer tooling and security-focused systems.
 
-### 🛠️ Tech stack
+- **Current focus:** TaskFlow, a full-stack project management platform with an MCP server for AI agents
+- **Interests:** the Model Context Protocol (MCP), AI agent tooling, and applied security
+- **Core technologies:** Python, TypeScript, FastAPI, Next.js, WebSockets, Docker
+
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,docker,git,linux,html,css&theme=dark" />
 </p>
 
-### 🚀 Featured projects
+## Featured Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| ⭐ [**TaskFlow**](https://github.com/lorenzoamantea1/TaskFlow) | Full-stack project management: float-position Kanban board, teams & RBAC, mentions, notifications, analytics | TypeScript · Python · FastAPI · Next.js · Postgres |
-| 🤖 [**taskflow-mcp**](https://github.com/lorenzoamantea1/taskflow-mcp) | MCP server exposing the TaskFlow API as 22 stdio tools for AI agents (Claude Desktop, Claude Code, any MCP client) | Python |
-| 🔐 [**ShieldChat**](https://github.com/lorenzoamantea1/ShieldChat) | Secure chat over WebSockets with AES-GCM 256-bit message encryption and RSA authentication | Python |
+**[TaskFlow](https://github.com/lorenzoamantea1/TaskFlow)** — Full-stack project management platform with a float-position Kanban board, teams & RBAC, comments with mentions, notifications, attachments, and analytics.
 
----
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**[taskflow-mcp](https://github.com/lorenzoamantea1/taskflow-mcp)** — MCP server exposing the TaskFlow REST API as 22 stdio tools for AI agents; works with Claude Desktop, Claude Code, and any MCP client.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-674fc9?style=flat-square)
+
+**[ShieldChat](https://github.com/lorenzoamantea1/ShieldChat)** — Secure chat system built on WebSockets, using AES-GCM 256-bit encryption for messages and RSA authentication.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square)
+
+## GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/?username=lorenzoamantea1&title_color=674fc9&text_color=9f9f9f&show_icons=true&bg_color=00000000&hide_border=true&icon_color=674fc9&hide_title=true&count_private=true" />
