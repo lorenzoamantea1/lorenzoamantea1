@@ -43,8 +43,11 @@ I'm a full-stack developer focused on building practical, production-grade softw
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/?username=lorenzoamantea1&title_color=674fc9&text_color=9f9f9f&show_icons=true&bg_color=00000000&hide_border=true&icon_color=674fc9&hide_title=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lorenzoamantea1&title_color=674fc9&text_color=9f9f9f&show_icons=true&bg_color=00000000&hide_border=true&icon_color=674fc9&hide_title=true&layout=compact&count_private=true" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lorenzoamantea1&theme=github_dark&hide_title=true" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lorenzoamantea1&theme=github_dark&hide_title=true" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=lorenzoamantea1&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
