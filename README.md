@@ -38,9 +38,9 @@ I'm a full-stack developer focused on building practical, production-grade softw
 
 **[Squall](https://github.com/lorenzoamantea1/Squall)** — A ground-up DDoS botnet in the hub-and-spoke shape (controller / mesh nodes / flood clients): gossip-meshed nodes, an adaptive flood engine (token bucket + AIMD + backpressure), a role-based operator shell, and a live web dashboard with Prometheus metrics.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Crypto](https://img.shields.io/badge/Crypto-Ed25519%20%C2%B7%20ChaCha20-Poly1305-2ea44f?style=flat-square)
-
 > ⚠️ **Warning:** use at your own risk — no warranty, express or implied.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Crypto](https://img.shields.io/badge/Crypto-Ed25519%20%C2%B7%20ChaCha20-Poly1305-2ea44f?style=flat-square)
 
 ## GitHub Stats
 
