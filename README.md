@@ -40,7 +40,7 @@ I'm a full-stack developer focused on building practical, production-grade softw
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Crypto](https://img.shields.io/badge/Crypto-Ed25519%20%C2%B7%20ChaCha20-Poly1305-2ea44f?style=flat-square)
 
-> ⚠️ **Warning:** Squall is built to do harm — it is, at heart, a storm on demand. Aimed at the wrong target, sixty clients will happily melt a small server (~10k requests/s), so mind where you point the fleet. Mind the weather.
+> ⚠️ **Warning:** Squall does harm by design — run it on *your own* devices. Aimed at someone else's hardware, sixty clients will happily melt a small server (~10k requests/s). If a clone, a fork, or a mischievous agent points the storm somewhere it shouldn't, the damage is theirs, not mine: the software is provided "as is", without warranty, and whoever presses start owns the fallout.
 
 ## GitHub Stats
 
