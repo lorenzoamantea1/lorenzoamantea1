@@ -36,9 +36,11 @@ I'm a full-stack developer focused on building practical, production-grade softw
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-674fc9?style=flat-square)
 
-**[ShieldChat](https://github.com/lorenzoamantea1/ShieldChat)** — Secure chat system built on WebSockets, using AES-GCM 256-bit encryption for messages and RSA authentication.
+**[Squall](https://github.com/lorenzoamantea1/Squall)** — A ground-up DDoS botnet in the hub-and-spoke shape (controller / mesh nodes / flood clients): gossip-meshed nodes, an adaptive flood engine (token bucket + AIMD + backpressure), a role-based operator shell, and a live web dashboard with Prometheus metrics.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Crypto](https://img.shields.io/badge/Crypto-Ed25519%20%C2%B7%20ChaCha20-Poly1305-2ea44f?style=flat-square)
+
+> ⚠️ **Warning:** Squall is built to do harm — it is, at heart, a storm on demand. Aimed at the wrong target, sixty clients will happily melt a small server (~10k requests/s), so mind where you point the fleet. Mind the weather.
 
 ## GitHub Stats
 
