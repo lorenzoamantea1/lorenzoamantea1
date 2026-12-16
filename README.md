@@ -40,7 +40,7 @@ I'm a full-stack developer focused on building practical, production-grade softw
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Crypto](https://img.shields.io/badge/Crypto-Ed25519%20%C2%B7%20ChaCha20-Poly1305-2ea44f?style=flat-square)
 
-> ⚠️ **Warning:** provided "as is", without warranty of any kind, express or implied — use at your own risk.
+> ⚠️ **Warning:** use at your own risk — no warranty, express or implied.
 
 ## GitHub Stats
 
